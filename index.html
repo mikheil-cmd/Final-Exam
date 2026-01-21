@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <a href="./images/top_bar_loc.png"><i class="fas fa-map-marker-alt"></i> Rezila, 16 Grotton St, Brooklyn</a>
+      <a href="tel:+12062142288"><i class="fas fa-phone"></i> +1 206-214-2288</a>
+      <a href="mailto:support@rezila.com"><i class="fas fa-envelope"></i> support@rezila.com</a>
+    </div>
+    <div class="top-bar-right">
+    </div>
+  </div>
+
+  <header>
+    <div class="nav-container">
+            <nav>
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Listings</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </nav>
+      <div class="logo">
+        <i class="fas fa-home"></i> Rezila
+      </div>
+
+      <div class="auth-buttons">
+        <button href="#" class="btn open-register">Login / Register</button>
+        <a href="#" class="btn btn-primary">Add Listing</a>
+      </div>
+    </div>
+<button class="hamburger" id="hamburger">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#" class="active">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Listings</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Blogs</a></li>
+  </ul>
+
+  <div class="mobile-auth">
+    <button class="btn open-register">Login / Register</button>
+    <a href="#" class="btn btn-primary">Add Listing</a>
+  </div>
+</div>+
+    
+  </header>
+
+      <!-- რეგისტრაციის ფანჯარა -->
+<div class="modal" id="registerModal">
+  <div class="modal-content">
+    <span class="close-btn" id="closeModal">&times;</span>
+    <h2>Register</h2>
+    <form id="registerForm">
+      <input type="text" id="username" placeholder="Username" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="password" id="password" placeholder="Password" required />
+      <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+      <button type="submit">Sign Up</button>
+      <p id="formMessage" class="form-message"></p>
+    </form>
+  </div>
+</div>
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-image-placeholder">
+         <img src="./images/Home_pic1.jpg" alt="" class="hero-img">
+      </div>
+
+      <div class="hero-left">
+        <h4>REAL ESTATE</h4>
+        <h1>Find a perfect <span>home you love..!</span></h1>
+        <p>Etiam eget elementum elit. Aenean dignissim dapibus vestibulum. Integer a dolor eu sapien sodales vulputate ac in purus.</p>
+
+        <div class="search-form">
+          <div class="tabs">
+            <div class="tab active">For Sale</div>
+            <div class="tab">For Rent</div>
+          </div>
+
+          <div class="form-group">
+            <label>Location</label>
+            <input type="text" placeholder="New York, San Francisco, etc" />
+          </div>
+
+          <div class="form-group">
+            <label>Property Type</label>
+            <select>
+              <option>Select Property Type</option>
+              <option>Apartment</option>
+              <option>House</option>
+              <option>Villa</option>
+              <option>Commercial</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Rooms</label>
+            <select>
+              <option>Select Rooms</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3+</option>
+            </select>
+          </div>
+
+          <a href="#" class="advance-link">⇢ Advance Search</a>
+
+          <button class="btn-search">
+            <i class="fas fa-search"></i> Search
+          </button>
+        </div>
+      </div>
+
+
+    </div>
+
+    <div class="stats">
+      <div class="stat-item">
+        <i class="fas fa-smile-beam fa-2x"></i>
+        72k+ Happy Customers
+      </div>
+      <div class="stat-item">
+        <i class="fas fa-home fa-2x"></i>
+        200+ New Listings Everyday!
+      </div>
+    </div>
+  </section>
+
+  <section class="who-we">
+  <div class="container">
+
+    <div class="content">
+      <span class="label">WHO ARE WE</span>
+
+      <h1>
+        Assisting individuals in <br />
+        allocating the appropriate <br />
+        real estate.
+      </h1>
+
+      <p class="description">
+        Donec porttitor euismod dignissim. Nullam a lacinia ipsum,
+        nec dignissim purus. Nulla facilisi.
+      </p>
+
+      <div class="features">
+        <div class="feature">
+          <div class="icon"><img src="./images/Group.png" alt=""></div>
+          <div>
+            <h4>Donec porttitor euismod</h4>
+            <p>Nullam a lacinia ipsum, nec dignissim purus.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="icon"><img src="./images/Personal.png" alt=""></div>
+          <div>
+            <h4>Donec porttitor euismod</h4>
+            <p>Nullam a lacinia ipsum, nec dignissim purus.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="images">
+      <div class="image large">
+        <img src="./images/House1.png" alt="House" />
+      </div>
+
+      <div class="image small top">
+        <img src="./images/Bed1.png" alt="Bedroom" />
+      </div>
+
+      <div class="image small bottom">
+        <img src="./images/bed2.png" alt="Living Room" />
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="property-listings">
+  <h2>Checkout Our New</h2>
+  <p>Latest Listed Properties</p>
+  <p class="subtitle">Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus.</p>
+
+  <div class="filters">
+    <button class="active">All</button>
+    <button>Sell</button>
+    <button>Rent</button>
+  </div>
+
+  <div class="properties">
+    <div class="property-card popular">
+      <img src="images/property1.jpg" alt="Tranquil Haven in the Woods">
+      <h3>$5,970</h3>
+      <p class="title">Tranquil Haven in the Woods</p>
+      <p class="address">103 Wright Court, Burien, WA 98168</p>
+      <p class="details">4 Beds · 3 Bath</p>
+      <span class="tag">Popular</span>
+    </div>
+
+    <div class="property-card new">
+      <img src="images/property2.jpg" alt="Serene Retreat by the Lake">
+      <h3>$1,970</h3>
+      <p class="title">Serene Retreat by the Lake</p>
+      <p class="address">1964 Jehovah Drive, VA 22408</p>
+      <p class="details">3 Beds · 2 Bath</p>
+      <span class="tag">New Listing</span>
+    </div>
+
+    <div class="property-card discount">
+      <img src="images/property3.jpg" alt="Charming Cottage in the Meadow">
+      <h3>$3,450</h3>
+      <p class="title">Charming Cottage in the Meadow</p>
+      <p class="address">1508 Centennial Farm Road, Harlan, 51537</p>
+      <p class="details">4 Beds · 4 Bath</p>
+      <span class="tag">Discounted Price</span>
+    </div>
+
+    <div class="property-card popular">
+      <img src="images/property4.jpg" alt="Grand Estate">
+      <h3>$2,389</h3>
+      <p class="title">Grand Estate</p>
+      <p class="address">103 Wright Court</p>
+      <p class="details">4 Beds · 3 Bath</p>
+      <span class="tag">Popular</span>
+    </div>
+  </div>
+</section>
+
+<section class="services-section">
+  <div class="container">
+    <div class="services-header">
+    <h4 class="section-subtitle">OUR SERVICES</h4>
+    <h2 class="section-title">Donec porttitor euismod dignissim</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="icon">🏠</div>
+        <h3>Buy a New Home</h3>
+        <p>Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">💼</div>
+        <h3>Sell a House</h3>
+        <p>Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🔑</div>
+        <h3>Rent a House</h3>
+        <p>Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blogs">
+  <div class="blogs-container">
+
+    <span class="blogs-label">WHAT’S TRENDING</span>
+    <h2 class="blogs-title">Latest Blogs & Posts</h2>
+
+    <div class="blogs-grid">
+      <article class="blog-card">
+        <div class="blog-image">
+          <span class="date">
+            <strong>28</strong>
+            <small>Tue</small>
+          </span>
+          <img src="./images/office.png" alt="Blog 1">
+        </div>
+
+        <h3>Top 10 Home Buying Mistakes to Avoid</h3>
+        <p>
+          Etiam eget elementum elit. Aenean dignissim dapibus vestibulum.
+        </p>
+
+        <button class="arrow-btn">→</button>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-image">
+          <span class="date">
+            <strong>08</strong>
+            <small>Mon</small>
+          </span>
+          <img src="./images/houses.png" alt="Blog 2">
+        </div>
+
+        <h3>How to Stage Your Home for a Quick Sale</h3>
+        <p>
+          Nullam odio lacus, dictum quis erat congue, vehicula venenatis nunc.
+        </p>
+
+        <button class="arrow-btn">→</button>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-image">
+          <span class="date">
+            <strong>26</strong>
+            <small>Wed</small>
+          </span>
+          <img src="./images/working.png" alt="Blog 3">
+        </div>
+
+        <h3>5 Tips for First-Time Home Sellers</h3>
+        <p>
+          In hac habitasse platea dictumst. Phasellus vel velit vel augue maximus.
+        </p>
+
+        <button class="arrow-btn">→</button>
+      </article>
+
+    </div>
+
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-top">
+
+    <div class="footer-col brand">
+      <div class="logo">
+        <span class="logo-icon">⌂</span>
+        <strong>Rezillo</strong>
+      </div>
+
+      <p>
+        2728 Hickory StreetSalt<br>
+        Lake City, UT 84104
+      </p>
+
+      <p>📞 +1 206-214-2298</p>
+      <p>✉ support@rezillo.com</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Listings</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Become a Agent</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Discovery</h4>
+      <ul>
+        <li><a href="#">Canada</a></li>
+        <li><a href="#">United States</a></li>
+        <li><a href="#">Germany</a></li>
+        <li><a href="#">Africa</a></li>
+        <li><a href="#">India</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Subscribe to our Newsletter!</h4>
+
+      <div class="newsletter">
+        <input type="email" placeholder="Email Address">
+        <button>→</button>
+      </div>
+
+      <h4 class="follow-title">Follow Us on</h4>
+      <div class="socials">
+        <a href="#">in</a>
+        <a href="#">f</a>
+        <a href="#">◎</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="footer-bottom">
+    <p>© Rezillo – All rights reserved</p>
+
+    <div class="footer-links">
+      <a href="#">Terms and Conditions</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Disclaimer</a>
+    </div>
+  </div>
+</footer>
+
+<div id="cookie-notice" class="cookie-notice">
+  <p>We use cookies to improve your experience.</p>
+  <button id="acceptCookies">Accept</button>
+</div>
+
+
+
+
+    <button id="scrollTopBtn" class="scroll-top">↑</button>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
